@@ -2,7 +2,7 @@
 
 Навчальний сайт, створений під час практики для Полтавської обласної бібліотеки для юнацтва імені Олеся Гончара.
 
-**🔗 Переглянути сайт:** https://annakostenko12.github.io/den-ridnoi-movy/
+**🔗 Переглянути сайт:** [https://annakostenko12.github.io/den-ridnoi-movy/](https://annakostenko12.github.io/den-ridnoi-movy/)
 
 ## Сторінки
 
