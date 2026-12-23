@@ -38,6 +38,7 @@ if ($('.words')) {
   ].forEach(([word, meaning]) => {
     const card = document.createElement('button');
     card.className = 'word';
+      card.dataset.word = word;
     card.textContent = word;
     card.setAttribute('aria-pressed', false);
     card.onclick = () => {
@@ -147,9 +148,10 @@ if ($('#search')) {
   const cards = [...document.querySelectorAll('.word')];
   const day = Math.floor(Date.now() / 86400000);
   $('#daily').textContent = `Слово дня: ${cards[day % cards.length].textContent}`;
+  const normalize = t => t.trim().toLowerCase().replace(/['ʼ`]/g, '’');
   $('#search').oninput = e => {
-    const value = e.target.value.trim().toLowerCase();
-    cards.forEach(c => c.hidden = !c.textContent.toLowerCase().includes(value));
+    const value = normalize(e.target.value);
+    cards.forEach(c => c.hidden = !normalize(c.dataset.word).includes(value));
   };
 }
 
